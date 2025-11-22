@@ -1,0 +1,5 @@
+{
+  "name": "Text toaudio system",
+  "description": "A minimal viable platform for video collaboration, accessibility, and AI-driven learning. Features role-based access, multi-language support, synchronized transcripts, and an AI Tutor powered by Gemini.",
+  "requestFramePermissions": []
+}

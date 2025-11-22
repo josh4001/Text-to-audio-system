@@ -1,11 +1,59 @@
-<div align="center">
+# EduStream AI - Local Setup Guide
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+## Prerequisites
+1. **Node.js**: Install from [nodejs.org](https://nodejs.org/).
+2. **Visual Studio Code**: Recommended editor.
 
-  <h1>Built with AI Studio</h2>
+## Folder Structure
+Manually organize your files like this:
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+```
+edustream-app/
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── components/     <-- Copy all component files here
+│   │   ├── services/       <-- Copy geminiService.ts here
+│   │   ├── App.tsx
+│   │   ├── index.tsx       <-- Entry point
+│   │   ├── types.ts
+│   │   └── constants.ts
+│   ├── index.html
+│   ├── package.json
+│   └── vite.config.ts
+│
+└── backend/
+    ├── controllers/
+    ├── routes/
+    ├── server.js
+    └── package.json
+```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Installation & Running
 
-</div>
+### 1. Backend (API Server)
+The backend handles file uploads and data management.
+
+```bash
+cd backend
+npm install
+npm start
+```
+*Server will run on http://localhost:5000*
+
+### 2. Frontend (React App)
+The user interface.
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+*App will run on http://localhost:5173*
+
+## API Keys
+Create a `.env` file in the `frontend` folder to use the Gemini AI features:
+
+```env
+VITE_API_KEY=your_google_gemini_api_key_here
+```
